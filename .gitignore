@@ -1,0 +1,5 @@
+*.zip
+qwiic_adapter/jlcpcb/
+qwiic_adapter/qwiic_adapter-backups
+testbench/jlcpcb/
+testbench/testbench-backups
